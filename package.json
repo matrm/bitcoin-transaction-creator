@@ -1,14 +1,29 @@
 {
   "name": "bitcoin-transaction-creator",
+  "private": true,
   "version": "1.0.0",
-  "main": "build-html.js",
+  "description": "A transaction creator and offline signer for Bitcoin SV.",
+  "type": "module",
   "scripts": {
-    "build-html": "node build-html.js"
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "npm run build && vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "author": "matrm <matrm@gmx.com>",
-  "license": "Open BSV",
+  "license": "SEE LICENSE IN LICENSE.txt",
   "repository": {
     "type": "git",
-    "url": "https://github.com/matrm/bitcoin-transaction-creator.git"
+    "url": "git+https://github.com/matrm/bitcoin-transaction-creator.git"
+  },
+  "devDependencies": {
+    "@bsv/sdk": "^4.0.1",
+    "@types/node": "^26.6.6",
+    "fetch-rate-limited": "^1.0.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.5",
+    "vite-plugin-singlefile": "^2.3.4",
+    "vitest": "^5.0.5"
   }
 }

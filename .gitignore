@@ -1,2 +1,9 @@
-node_modules/
-lib/
+/node_modules
+/coverage
+/dist
+.DS_Store
+npm-debug.log
+GEMINI.md
+CLAUDE.md
+/temp
+/todo
